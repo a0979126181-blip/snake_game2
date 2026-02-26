@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Snake Weaver",
+  "description": "A classic Snake game modernized with AI-generated themes. Use your keyboard or touch controls to navigate, eat food, and grow. Ask Gemini to style your game with prompts like 'Cyberpunk City' or 'Candyland'.",
+  "requestFramePermissions": []
+}
